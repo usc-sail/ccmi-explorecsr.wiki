@@ -3,7 +3,7 @@
 Table of Contents
 =================
 
-  * [What will I learn at the end of this workshop](#takeaway)
+  * [What will I learn at the end of this workshop?](#takeaway)
   * [Do I need to know any programming languages?](#prog)
     * [I have never used Python before, what do I do?](#python)
     * [How do I run Python code?](#how-python)
