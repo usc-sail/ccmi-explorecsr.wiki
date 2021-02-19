@@ -1,0 +1,1 @@
+The Center for Computational Media Intelligence, SAIL, USC
