@@ -24,17 +24,17 @@ Table of Contents
         We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
   * [What is Colab?](#colab)
     * [How do I set it up?](#how-colab)
-    - Resources to get started with google colab:
-        * https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb
-        * https://colab.research.google.com/notebooks/intro.ipynb
+        - Resources to get started with google colab:
+            * https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb
+            * https://colab.research.google.com/notebooks/intro.ipynb
 
-   - Activity: Once you read these resources, we recommend you
+       - Activity: Once you read these resources, we recommend you
 
-       *  start a colab of your own
-       * play around with the cells
-       * add text/markdown
+           - [] start a colab of your own
+           - [] play around with the cells
+           - [] add text/markdown
 
-    - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
+       - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
 
     * [Where is colab?](#where-colab)
     * (RH) [Runtime - Hosted vs Local](#colab-runtime)
