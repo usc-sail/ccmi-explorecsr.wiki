@@ -5,36 +5,36 @@ Table of Contents
 
   * [What will I learn at the end of this workshop?](#takeaway)
      - Workshop: 
-     * Get a basic understanding of different aspects of computational intelligence with special application to media domain 
-     * Interact with mentors in graduate school and industry 
-     * Get a hands-on experience working on a computational media project  
+         * Get a basic understanding of different aspects of computational intelligence with special application to media domain 
+         * Interact with mentors in graduate school and industry 
+         * Get a hands-on experience working on a computational media project  
      - Project: 
-     * Learn to set up a machine learning environment in google colab (see #colab) to do data analysis and interpretation. 
+         * Learn to set up a machine learning environment in google colab (see #colab) to do data analysis and interpretation. 
      work with different data modalities: learn to read data, pre-process it and feed it to different machine learning models to get predictions.
-     *  further learn how to understand/interpret predictions of the different systems toward your project goal. 
+         *  further learn how to understand/interpret predictions of the different systems toward your project goal. 
      Softskills Workshop 
-     * Interact with leaders in academia/industry to hone your soft skills  
-     > [TODO]: Mention about grad school?
+         * Interact with leaders in academia/industry to hone your soft skills  
+         > [TODO]: Mention about grad school?
   * [Do I need to know any programming languages?](#prog)
      No, but we expect you to learn enough python programing to be able to understand/write basic modules discussed in the different workshops. We will be sharing most of the code you need, but understanding basic python programming is a skill we expect you will have by end of the workshop/project.  
     * [I have never used Python before, what do I do?](#python)
-    Not to worry! Python is a user friendly programming language that can be learnt easily. We recommend you get started with the following:
-     > [TODO] add links  
+        Not to worry! Python is a user friendly programming language that can be learnt easily. We recommend you get started with the following:
+        > [TODO] add links  
     * [How do I run Python code?](#how-python)
-    We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
+        We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
   * [What is Colab?](#colab)
     * [How do I set it up?](#how-colab)
-       Resources to get started with google colab:
-* https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb
-* https://colab.research.google.com/notebooks/intro.ipynb
+    - Resources to get started with google colab:
+        * https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb
+        * https://colab.research.google.com/notebooks/intro.ipynb
 
-      Activity: Once you read these resources, we recommend you
+   - Activity: Once you read these resources, we recommend you
 
-*  start a colab of your own
-* play around with the cells
-* add text/markdown
+       *  start a colab of your own
+       * play around with the cells
+       * add text/markdown
 
-Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
+    - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
 
     * [Where is colab?](#where-colab)
     * (RH) [Runtime - Hosted vs Local](#colab-runtime)
