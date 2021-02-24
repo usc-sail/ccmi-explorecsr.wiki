@@ -30,9 +30,9 @@ Table of Contents
 
        - Activity: Once you read these resources, we recommend you
 
-           - [] start a colab of your own
-           - [] play around with the cells
-           - [] add text/markdown
+           - [ ] start a colab of your own
+           - [ ] play around with the cells
+           - [ ] add text/markdown
 
        - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
 
