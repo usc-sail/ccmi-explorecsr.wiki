@@ -19,28 +19,28 @@ Table of Contents
 FAQ
 ===
 
-  # <a name="takeaway"></a> What will I learn at the end of this workshop?     
-     - Workshop: 
+# <a name="takeaway"></a> What will I learn at the end of this workshop?     
+- Workshop: 
          * Get a basic understanding of different aspects of computational intelligence with special application to media domain 
          * Interact with mentors in graduate school and industry 
          * Get a hands-on experience working on a computational media project  
-     - Project: 
+- Project: 
          * Learn to set up a machine learning environment in google colab (see #colab) to do data analysis and interpretation. 
      work with different data modalities: learn to read data, pre-process it and feed it to different machine learning models to get predictions.
          *  further learn how to understand/interpret predictions of the different systems toward your project goal. 
-     Softskills Workshop 
+- Softskills Workshop:
          * Interact with leaders in academia/industry to hone your soft skills  
          > [TODO]: Mention about grad school?
-  # Do I need to know any programming languages?]<a name="prog"></a>.   
+# <a name="prog"></a> Do I need to know any programming languages?   
      No, but we expect you to learn enough python programing to be able to understand/write basic modules discussed in the different workshops. We will be sharing most of the code you need, but understanding basic python programming is a skill we expect you will have by end of the workshop/project.  
-    # I have never used Python before, what do I do? <a name="python"></a>.   
+# <a name="python"></a> I have never used Python before, what do I do?     
         Not to worry! Python is a user friendly programming language that can be learnt easily. We recommend you get started with the following:
         > [TODO] add links  
-    # How do I run Python code?  <a name="how-python"></a>     
+# <a name="how-python"></a> How do I run Python code?      
         We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
-   # What is Colab? <a name="colab"></a>
-       # How do I set it up? <a name="how-colab"></a>.   
-        - Resources to get started with google colab:
+# <a name="colab"></a> What is Colab? 
+# <a name="how-colab"></a> How do I set it up?   
+       - Resources to get started with google colab:
             * [Basic intro to colab](https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb) 
             [TODO]: this link doesn't work on git
             * [Get started with python in colab](https://colab.research.google.com/notebooks/intro.ipynb)
@@ -55,8 +55,8 @@ FAQ
 
        - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.
 
-    * Where is colab? <a name="where-colab"></a>.   
-    * (RH) Runtime - Hosted vs Local <a name="colab-runtime"></a>.   
+    * <a name="where-colab"></a> Where is colab?   
+    * <a name="colab-runtime"></a> (RH) Runtime - Hosted vs Local   
   * (RH)What is cloud (& specifically GCP)? <a name="cloud"></a>.   
     * What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?) <a name="cloud-instance"></a>.   
     * How do I do this? Things I should keep in mind <a name="colab-gcp"></a>.   
