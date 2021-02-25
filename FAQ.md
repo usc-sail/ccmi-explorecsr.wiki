@@ -19,7 +19,7 @@ Table of Contents
 FAQ
 ===
 
-  * [What will I learn at the end of this workshop?](#takeaway)
+  * [What will I learn at the end of this workshop?]<a name="takeaway"></a>
      - Workshop: 
          * Get a basic understanding of different aspects of computational intelligence with special application to media domain 
          * Interact with mentors in graduate school and industry 
@@ -63,4 +63,4 @@ FAQ
   * (RH) [Github basics - (both for this repo and potentially projects)](#github)
 ------------------
 
-# What is Colab?  <a name="colab"></a>
+# What is Colab?  
