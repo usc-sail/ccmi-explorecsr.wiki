@@ -45,8 +45,7 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
 - Resources to get started with google colab:
     * [Basic intro to colab](https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb) 
     [TODO]: this link doesn't work on git
-    * [Get started with python in colab](https://colab.research.google.com/notebooks/intro.ipynb)
-
+    * [Get started with python in colab](https://colab.research.google.com/notebooks/intro.ipynb)    
 - Activity: Once you go through these resources, we recommend you
     - [ ] start a colab of your own
     - [ ] play around with the cells
@@ -61,4 +60,5 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
     * <a name="cloud-instance"></a> What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?)   
     * <a name="colab-gcp"></a>  How do I do this? Things I should keep in mind  
 # <a name="github"></a> (RH) Github basics - (both for this repo and potentially projects)    
+
 ------------------
