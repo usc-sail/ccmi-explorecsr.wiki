@@ -37,7 +37,7 @@ No, but we expect you to learn enough python programing to be able to understand
 ### <a name="python"></a> I have never used Python before, what do I do?           
 Not to worry! Python is a user friendly programming language that can be learnt easily. We recommend you get started with the following:
 > [TODO] add links       
-## <a name="how-python"></a> How do I run Python code?           
+### <a name="how-python"></a> How do I run Python code?           
 We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
 
 # <a name="colab"></a> What is Colab?      
