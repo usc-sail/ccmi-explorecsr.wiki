@@ -19,7 +19,7 @@ Table of Contents
 FAQ
 ===
 
-  # What will I learn at the end of this workshop? <a name="takeaway"></a>.   
+  # <a name="takeaway"></a> What will I learn at the end of this workshop?     
      - Workshop: 
          * Get a basic understanding of different aspects of computational intelligence with special application to media domain 
          * Interact with mentors in graduate school and industry 
