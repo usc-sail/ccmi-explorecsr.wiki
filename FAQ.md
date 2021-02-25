@@ -1,4 +1,4 @@
-## CCMI-Google ExploreCSR workshop - frequently asked questions
+# CCMI-Google ExploreCSR workshop - frequently asked questions
 
 Table of Contents
 =================
