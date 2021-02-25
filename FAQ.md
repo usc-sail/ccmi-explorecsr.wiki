@@ -2,8 +2,9 @@
 
 Table of Contents
 =================
-  * [What will I learn at the end of this workshop?](#takeaway)
-  * [Do I need to know any programming languages?](#prog)
+  * [What will I learn at the end of this workshop?](#takeaway).   
+  * [Do I need to know any programming languages?](#prog).    
+
 FAQ
 ===
 
