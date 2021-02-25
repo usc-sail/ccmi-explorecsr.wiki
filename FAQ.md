@@ -13,7 +13,9 @@ Table of Contents
   * (RH)[What is cloud (& specifically GCP)?](#cloud)
        * [What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?)](#cloud-instance)
        * [How do I do this? Things I should keep in mind](#colab-gcp)
-  * (RH) [Github basics - (both for this repo and potentially projects)](#github)
+  * (RH) [Github basics - (both for this repo and potentially projects)](#github)   
+
+
 FAQ
 ===
 
