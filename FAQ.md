@@ -25,7 +25,7 @@ Table of Contents
   * [What is Colab?](#colab)
     * [How do I set it up?](#how-colab)
         - Resources to get started with google colab:
-            * [Basic intro to colab](https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb)
+            * [Basic intro to colab](https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_[…]p_learning/l01c01_introduction_to_colab_and_python.ipynb) TODO: this link doesn't work on git
             * [Get started with python in colab](https://colab.research.google.com/notebooks/intro.ipynb)
 
        - Activity: Once you go through these resources, we recommend you
