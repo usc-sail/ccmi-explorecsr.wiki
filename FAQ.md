@@ -55,7 +55,8 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
 
 - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.     
 ### <a name="where-colab"></a> Where is colab?        
-### <a name="colab-runtime"></a> (RH) Runtime - Hosted vs Local        
+### <a name="colab-runtime"></a> (RH) Runtime - Hosted vs Local
+Runtime refers to the actual physical machine on which your piece of code written on colab will be executed. Colab by default offers a "hosted" CPU runtime for free for a limited time. Alternatively, there is an option to run code on your "local" machine as well. However, since you will be working with Machine Learning models for your projects, we recommend running code on more powerful machines (Google Cloud).
 
 # <a name="cloud"></a> (RH)What is cloud (& specifically GCP)?   
 ### <a name="cloud-instance"></a> What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?)   
