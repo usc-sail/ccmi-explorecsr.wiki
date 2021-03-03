@@ -11,8 +11,8 @@ Table of Contents
        * [Where is colab?](#where-colab)
        * [Runtime - Hosted vs Local](#colab-runtime)
   * [What is cloud (& specifically GCP)?](#cloud)
-       * [What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?)](#cloud-instance)
-       * [How do I do this? Things I should keep in mind](#colab-gcp)
+       * [What is an instance?](#gcp-instance)
+       * [How do I do use colab with gcp?](#colab-gcp)
   * [Github basics - (both for this repo and potentially projects)](#github)   
 
 
@@ -60,8 +60,10 @@ Runtime refers to the actual physical machine on which your piece of code writte
 
 # <a name="cloud"></a> What is cloud (& specifically GCP)?
 Cloud refers to clusters of powerful machines which can be accessed and controlled over the internet. Cloud computing makes it easy to customize a machine (e.g, #CPUs, RAM, Storage) for short-term usage based on the required specifications for any task. In this workshop series, we will be using cloud-computing resources provide by Google, known as GCP ([Read More](https://www.zdnet.com/article/what-google-cloud-platform-is-and-why-youd-use-it/))
-### <a name="cloud-instance"></a> What is an instance, and what does it mean to be using colab/terminal on a cloud instance? (Can I not run code on my computer?)   
-### <a name="colab-gcp"></a>  How do I do this? Things I should keep in mind  
+### <a name="gcp-instance"></a> What is an instance?
+A Virtual Machine (VM) instance refers to a particular physical machine that is allocated upon request, given the required specifications. In this workshop series your mentor will be providing you access to a VM instance, so you do not have to worry about requesting instances.
+### <a name="colab-gcp"></a>  How do I do use colab with gcp?
+There are a few steps involved in integrating gcp runtime with a colab notebook, that have been outlined ([here](https://github.com/usc-sail/ccmi-explorecsr/blob/main/gcp_colab_walkthrough.md)). We will be using  
 # <a name="github"></a> Github basics - (both for this repo and potentially projects)    
 
 ------------------
