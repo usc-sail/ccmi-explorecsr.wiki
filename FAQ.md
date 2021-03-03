@@ -10,7 +10,7 @@ Table of Contents
        * [How do I set it up?](#how-colab)
        * [Where is colab?](#where-colab)
        * [Runtime - Hosted vs Local](#colab-runtime)
-  * [What is cloud (& specifically GCP)?](#cloud)
+  * [What is cloud?](#cloud)
        * [What is an instance?](#gcp-instance)
        * [How do I do use colab with gcp?](#colab-gcp)
   * [Github basics - (both for this repo and potentially projects)](#github)   
@@ -58,8 +58,8 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
 ### <a name="colab-runtime"></a> Runtime - Hosted vs Local
 Runtime refers to the actual physical machine on which your piece of code written on colab will be executed. Colab by default offers a "hosted" CPU runtime for free for a limited time. Alternatively, there is an option to run code on your "local" machine as well. However, since you will be working with Machine Learning models for your projects, we recommend running code on more powerful machines (Google Cloud).
 
-# <a name="cloud"></a> What is cloud (& specifically GCP)?
-Cloud refers to clusters of powerful machines which can be accessed and controlled over the internet. Cloud computing makes it easy to customize a machine (e.g, #CPUs, RAM, Storage) for short-term usage based on the required specifications for any task. In this workshop series, we will be using cloud-computing resources provide by Google, known as GCP ([Read More](https://www.zdnet.com/article/what-google-cloud-platform-is-and-why-youd-use-it/))
+# <a name="cloud"></a> What is cloud?
+Cloud refers to clusters of powerful machines which can be accessed and controlled over the internet. Cloud computing makes it easy to customize a machine (e.g, #CPUs, RAM, Storage) for short-term usage based on the required specifications for any task. In this workshop series, we will be using cloud-computing resources provide by Google, known as Google Cloud Platform ([Read More](https://www.zdnet.com/article/what-google-cloud-platform-is-and-why-youd-use-it/))
 ### <a name="gcp-instance"></a> What is an instance?
 A Virtual Machine (VM) instance refers to a particular physical machine that is allocated upon request, given the required specifications. In this workshop series your mentor will be providing you access to a VM instance, so you do not have to worry about requesting instances. You can find details [here](https://cloud.google.com/compute/docs/instances) on how to connect to an instance and more.
 ### <a name="colab-gcp"></a>  How do I do use colab with gcp?
