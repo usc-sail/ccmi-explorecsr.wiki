@@ -38,7 +38,7 @@ Not to worry! Python is a user friendly programming language that can be learnt 
 > https://realpython.com/python-first-steps/       
 > https://docs.python-guide.org/intro/learning/
 ### <a name="how-python"></a> How do I run Python code?           
-We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
+We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following [guide](https://realpython.com/installing-python/). (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
 
 # <a name="colab"></a> What is Colab?      
 ### <a name="how-colab"></a> How do I set it up?        
