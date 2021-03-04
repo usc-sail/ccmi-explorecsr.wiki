@@ -24,7 +24,7 @@ FAQ
     * Interact with mentors in graduate school and industry 
     * Get a hands-on experience working on a computational media project  
 - Project: 
-    * Learn to set up a machine learning environment in google colab (see #colab) to do data analysis and interpretation. 
+    * Learn to set up a machine learning environment in google colab (see (#colab)) to do data analysis and interpretation. 
      work with different data modalities: learn to read data, pre-process it and feed it to different machine learning models to get predictions.
     *  further learn how to understand/interpret predictions of the different systems toward your project goal. 
 - Softskills Workshop:
