@@ -35,7 +35,8 @@ FAQ
 No, but we expect you to learn enough python programing to be able to understand/write basic modules discussed in the different workshops. We will be sharing most of the code you need, but understanding basic python programming is a skill we expect you will have by end of the workshop/project.  
 ### <a name="python"></a> I have never used Python before, what do I do?           
 Not to worry! Python is a user friendly programming language that can be learnt easily. We recommend you get started with the following:
-> [TODO] add links       
+> https://realpython.com/python-first-steps/       
+> https://docs.python-guide.org/intro/learning/
 ### <a name="how-python"></a> How do I run Python code?           
 We recommend you run python inside Colab (see #colab). But if you would like to compile python locally on your laptop, we suggest you follow the following guide. (compiling python locally can be a bit time consuming, so we really recommend you use colab which has pre-installed python)
 
