@@ -50,9 +50,11 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
     - [ ] play around with the cells
     - [ ] add text/markdown
     - [ ] run the [colab](https://github.com/usc-sail/ccmi-explorecsr/tree/main/workshop-1) for workshop 1  
+
 - Workshop 1 assignment: After you have become familiar with the workshop 1 material, we recommend you complete the simple assignment
-    -
-    -
+    - Edit your profile image [here](https://docs.google.com/presentation/d/1n71Akv5ObX9oGE0XJr9pVgO8oLP8pqkmis5YTL-lA0w/) by performing one or more augmentation/filtering techniques presented in the video section
+    - Record a sample of your voice, augment it using techniques shown in the audio section and add it to your slide
+
 - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.     
       
 ### <a name="colab-runtime"></a> Runtime - Hosted vs Local
