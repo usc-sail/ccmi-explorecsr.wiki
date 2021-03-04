@@ -49,8 +49,7 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
     - [ ] start a colab of your own
     - [ ] play around with the cells
     - [ ] add text/markdown
-    - [ ] run the colab for workshop 1 
-    [TODO]: add link to the colab 
+    - [ ] run the [colab](https://github.com/usc-sail/ccmi-explorecsr/tree/main/workshop-1) for workshop 1  
 
 - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.     
       
