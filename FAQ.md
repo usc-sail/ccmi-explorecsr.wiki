@@ -24,12 +24,12 @@ FAQ
     * Interact with mentors in graduate school and industry 
     * Get a hands-on experience working on a computational media project  
 - Project: 
-    * Learn to set up a machine learning environment in google colab (see (#colab)) to do data analysis and interpretation. 
+    * Learn to set up a machine learning environment in google colab (see #colab) to do data analysis and interpretation. 
      work with different data modalities: learn to read data, pre-process it and feed it to different machine learning models to get predictions.
     *  further learn how to understand/interpret predictions of the different systems toward your project goal. 
 - Softskills Workshop:
     * Interact with leaders in academia/industry to hone your soft skills  
-    > [TODO]: Mention about grad school?          
+    <!-- > [TODO]: Mention about grad school? -->         
 
 # <a name="prog"></a> Do I need to know any programming languages?             
 No, but we expect you to learn enough python programing to be able to understand/write basic modules discussed in the different workshops. We will be sharing most of the code you need, but understanding basic python programming is a skill we expect you will have by end of the workshop/project.  
