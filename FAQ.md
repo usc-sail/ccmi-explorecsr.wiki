@@ -12,7 +12,7 @@ Table of Contents
   * [What is cloud?](#cloud)
        * [What is an instance?](#gcp-instance)
        * [How do I do use colab with gcp?](#colab-gcp)
-  * [Github basics - (both for this repo and potentially projects)](#github)   
+ <!-- * [Github basics - (both for this repo and potentially projects)](#github)   -->
 
 
 FAQ
@@ -62,6 +62,6 @@ Cloud refers to clusters of powerful machines which can be accessed and controll
 A Virtual Machine (VM) instance refers to a particular physical machine that is allocated upon request, given the required specifications. In this workshop series your mentor will be providing you access to a VM instance, so you do not have to worry about requesting instances. You can find details [here](https://cloud.google.com/compute/docs/instances) on how to connect to an instance and more.
 ### <a name="colab-gcp"></a>  How do I do use colab with gcp?
 You can follow a few simple steps, outlined [here](https://github.com/usc-sail/ccmi-explorecsr/blob/main/gcp_colab_walkthrough.md), to integrate gcp runtime with a colab notebook. Your mentor should be able to provide you with the token link that you will need to connect gcp with colab.
-# <a name="github"></a> Github basics - (both for this repo and potentially projects)    
+<!--# <a name="github"></a> Github basics - (both for this repo and potentially projects)    -->
 
 ------------------
