@@ -45,7 +45,7 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
 - Resources to get started with google colab:
     * [Basic intro to colab](https://colab.research.google.com/github/tensorflow/examples/blob/master/courses/udacity_intro_to_tensorflow_for_deep_learning/l01c01_introduction_to_colab_and_python.ipynb)
     * [Get started with python in colab](https://colab.research.google.com/notebooks/intro.ipynb)    
-- Activity: Once you go through these resources, we recommend you
+- ###Activity: Once you go through these resources, we recommend you
     - [ ] start a colab of your own
     - [ ] play around with the cells
     - [ ] add text/markdown
