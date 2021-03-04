@@ -50,7 +50,9 @@ We recommend you run python inside Colab (see #colab). But if you would like to 
     - [ ] play around with the cells
     - [ ] add text/markdown
     - [ ] run the [colab](https://github.com/usc-sail/ccmi-explorecsr/tree/main/workshop-1) for workshop 1  
-
+- Workshop 1 assignment: After you have become familiar with the workshop 1 material, we recommend you complete the simple assignment
+    -
+    -
 - Note: You will be using colab a lot (and also python language with some useful libraries like numpy, scipy, pandas etc) for workshops/project.     
       
 ### <a name="colab-runtime"></a> Runtime - Hosted vs Local
